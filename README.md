@@ -1,21 +1,25 @@
 # Hey, I'm Karim 👋
 
-### Product-minded Software Engineer
+### Product Engineer & System Architect
 
-I enjoy turning ideas into useful products and solving real-world problems through software.
+I take digital products from idea to production — designing the user experience, building the web and mobile apps, and running the infrastructure behind them.
 
-My background is in frontend development, particularly JavaScript, TypeScript, React, and modern web technologies. But I'm interested in much more than just writing code — I enjoy exploring product ideas, understanding user needs, and figuring out how to build things better.
+My roots are in frontend (JavaScript, TypeScript, React), but I care about the whole product: understanding what users need, then building and running the system that delivers it.
 
-### A few things I'm interested in
+### Selected work
 
-- 🛠️ Software engineering & system design
+- **190k shoppers** — zero server downtime during peak Black Friday sales
+- **670 req/s** — load-tested and scaled for heavy Black Friday traffic
+- **Checkout rescue** — fixed payment drop loops and recovered lost customer baskets
+
+### What I'm into
+
+- 🛠️ System design & infrastructure
 - 💡 Product development & problem-solving
 - 🤖 AI engineering & intelligent tools
-- 🚀 Building side projects and experimenting with ideas
-- 🌱 Learning, exploring, and getting better at what I do
+- 🚀 Building side projects from idea to launch
 
-**Currently exploring:** AI-powered development,
-backend engineering, and building products from idea to launch.
+**Currently exploring:** AI-powered development.
 
 ### ⌨️ My coding activity
 
@@ -25,6 +29,7 @@ backend engineering, and building products from idea to launch.
 
 ### Let's connect 🤝
 
-- ▶️ [YouTube](https://www.youtube.com/@imkarimkarim)
+- 🪪 [Business card](https://imkarimkarim.github.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/imkarimkarim/)
+- ▶️ [YouTube](https://www.youtube.com/@imkarimkarim)
 - ✈️ [Telegram](https://t.me/pmkarim) — Feel free to DM me!
