@@ -2,13 +2,13 @@
 
 ### Product Engineer & System Architect
 
-I design and build web and mobile products, and I run the servers they live on. Most of my code is TypeScript and React (Next.js on the web, React Native and Expo on mobile), and I also handle the parts that keep a site up: Nginx, load testing with k6, and error tracking with Sentry.
+I design and build web and mobile products, and I run the servers they live on. Most of my code is TypeScript, React and Next.js, and I also handle the parts that keep a site up: Nginx, load testing with k6, and error tracking with Sentry.
 
 ### Recent work
 
 At QooeTalaee, a gold-jewelry store, I rebuilt the storefront from Nuxt 2 to Next.js 16 in about five months and got it ready for Black Friday. Load tests went from 52% errors at 30 visits/s to 0% errors at 670 visits/s. In the sale week the site served about 190k sessions, around five times a normal day. I also cut the homepage's backend calls from 5 per view to about 0.01 by serving it with incremental static regeneration (ISR).
 
-Before that I built React Native apps for a restaurant group, worked on a crypto exchange's web app up to its launch, and made [goje](https://github.com/imkarimkarim/goje), a free inventory and sales app for fruit and vegetable sellers.
+Before that I built mobile apps for a restaurant group, worked on a crypto exchange's web app up to its launch, and made [goje](https://github.com/imkarimkarim/goje), a free inventory and sales app for fruit and vegetable sellers.
 
 ### What I'm into
 
