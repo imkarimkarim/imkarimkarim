@@ -6,7 +6,7 @@ I design and build web and mobile products, and I run the servers they live on. 
 
 ### Recent work
 
-At QooeTalaee, a gold-jewelry store, I rebuilt the storefront from Nuxt 2 to Next.js 16 in about five months and got it ready for Black Friday. Load tests went from 52% errors at 30 visits/s to 0% errors at 670 visits/s. In the sale week the site served about 190k sessions, around five times a normal day. During the sale I also found buyers retrying a failed payment up to 22 times and fixed the checkout so it reloads their real basket.
+At QooeTalaee, a gold-jewelry store, I rebuilt the storefront from Nuxt 2 to Next.js 16 in about five months and got it ready for Black Friday. Load tests went from 52% errors at 30 visits/s to 0% errors at 670 visits/s. In the sale week the site served about 190k sessions, around five times a normal day. I also cut the homepage's backend calls from 5 per view to about 0.01 by serving it with incremental static regeneration (ISR).
 
 Before that I built React Native apps for a restaurant group, worked on a crypto exchange's web app up to its launch, and made [goje](https://github.com/imkarimkarim/goje), a free inventory and sales app for fruit and vegetable sellers.
 
