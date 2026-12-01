@@ -1,4 +1,4 @@
-# Hey, I'm Karim 👋
+# Hi 👋, I'm Karim
 
 ### Product Engineer & System Architect
 
