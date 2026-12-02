@@ -1,6 +1,6 @@
 # Hi 👋, I'm Karim
 
-### Product Engineer & System Architect
+### Product Engineer
 
 I design and build web and mobile products, and I run the servers they live on. Most of my code is TypeScript, React and Next.js, and I also handle the parts that keep a site up: Nginx, load testing with k6, and error tracking with Sentry.
 
