@@ -12,12 +12,10 @@ Before that I built mobile apps for a restaurant group, worked on a crypto excha
 
 ### What I'm into
 
-- System design and infrastructure
 - Product work: finding the problem worth solving
-- AI tools, which I use every day for coding
 - Side projects, which live under Cyrus Apps
-
-Right now I'm exploring AI-powered development.
+- System design and infrastructure
+- AI tools, which I use every day for coding
 
 ### Coding activity
 
